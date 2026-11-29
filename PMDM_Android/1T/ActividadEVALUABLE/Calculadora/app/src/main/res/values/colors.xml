@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <color name="black">#FF000000</color>
-    <color name="pureWhite">#FFFFFFFF</color>
-    <color name="lightGray">#F7F7F7</color>
-    <color name="neutralMediumGray">#757575</color>
-    <color name="orange">#FF6900</color>
-</resources>
